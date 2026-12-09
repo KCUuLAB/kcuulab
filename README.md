@@ -1,4 +1,27 @@
-# KCUuLAB 🧪
+<div align="center"><a name="readme-top"></a>
+
+<img src=".github/capa.png" alt="KCUuLAB" width="100%">
+
+# KCUuLAB
+
+**Links e material de cada vídeo do KCU Lab: homelab, IA local e programar com IA, em português.**
+
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+
+[![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+
+</div>
+
+<details>
+<summary><kbd>Índice</kbd></summary>
+
+- [📺 Segue o canal](#-segue-o-canal)
+- [🎬 Links dos vídeos](#-links-dos-vídeos)
+- [💬 Comentaste um vídeo?](#-comentaste-um-vídeo)
+- [🔗 Um link não funciona?](#-um-link-não-funciona)
+- [💬 Comunidade](#-comunidade)
+
+</details>
 
 **KCUuLAB | IA & Motion**
 
@@ -12,6 +35,12 @@ Aqui ficam os links e o material de cada vídeo.
 - **Site:** [lab.gguerreiro232.com](https://lab.gguerreiro232.com/)
 
 Os vídeos estão organizados no canal por playlists: [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk), [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0), [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) e [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## 🎬 Links dos vídeos
 
@@ -157,8 +186,20 @@ Cada link passa por `lab.gguerreiro232.com/go/<nome>` e leva-te ao projeto ou ao
 _133 links, do mais recente para o mais antigo._
 <!-- LINKS:FIM -->
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## 💬 Comentaste um vídeo?
 Se comentaste no Instagram, o link chega-te por mensagem direta. Se não chegou, está tudo nesta página e em [lab.gguerreiro232.com/go](https://lab.gguerreiro232.com/go/).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## 🔗 Um link não funciona?
 [Abre um aviso](https://github.com/KCUuLAB/kcuulab/issues/new/choose) com o nome do vídeo. Os links também são verificados automaticamente todas as semanas.
@@ -166,3 +207,36 @@ Se comentaste no Instagram, o link chega-te por mensagem direta. Se não chegou,
 ---
 Conteúdo deste repositório sob [CC BY 4.0](LICENSE). Os projetos citados pertencem aos respetivos autores e têm as suas próprias licenças; o KCUuLab não é afiliado a eles.
 [Privacidade](PRIVACY.md) · [Termos da loja](https://services.gguerreiro232.com/termos.html) · Contacto: kcuulab@proton.me
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+## 💬 Comunidade
+
+| | |
+|---|---|
+| 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
+| 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
+| ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+
+[voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcuu.lab/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
+[loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
+[loja-link]: https://whop.com/kcu-services/
+[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCUuLAB/kcuulab?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
