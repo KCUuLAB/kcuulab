@@ -36,12 +36,6 @@ Aqui ficam os links e o material de cada vídeo.
 
 Os vídeos estão organizados no canal por playlists: [APPS](https://www.youtube.com/playlist?list=PLIVKXaJQcbpk), [O MEU HOMELAB](https://www.youtube.com/playlist?list=PLFN4VmeoGrk0), [REPOSITÓRIOS GITHUB](https://www.youtube.com/playlist?list=PLfsd2JMz5hQs) e [SYSTEM FAILURE](https://www.youtube.com/playlist?list=PLbWGGjV1WeG4).
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 🎬 Links dos vídeos
 
 Cada link passa por `lab.gguerreiro232.com/go/<nome>` e leva-te ao projeto ou ao produto do vídeo. Esta tabela atualiza-se sozinha todos os dias.
@@ -186,20 +180,8 @@ Cada link passa por `lab.gguerreiro232.com/go/<nome>` e leva-te ao projeto ou ao
 _133 links, do mais recente para o mais antigo._
 <!-- LINKS:FIM -->
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 💬 Comentaste um vídeo?
 Se comentaste no Instagram, o link chega-te por mensagem direta. Se não chegou, está tudo nesta página e em [lab.gguerreiro232.com/go](https://lab.gguerreiro232.com/go/).
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## 🔗 Um link não funciona?
 [Abre um aviso](https://github.com/KCUuLAB/kcuulab/issues/new/choose) com o nome do vídeo. Os links também são verificados automaticamente todas as semanas.
@@ -227,7 +209,6 @@ Conteúdo deste repositório sob [CC BY 4.0](LICENSE). Os projetos citados perte
 [![][voltar]](#readme-top)
 
 </div>
-
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
