@@ -65,7 +65,7 @@ Carrega na imagem para ver o vídeo, ou no nome para ir ao projeto.
 
 ## 🔎 Todos, por tema
 
-Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cima. Esta lista atualiza-se sozinha todos os dias.
+Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cima. Onde diz «só link» não há vídeo só sobre isso. Esta lista atualiza-se sozinha todos os dias.
 
 <!-- LINKS:INICIO -->
 <details>
@@ -82,21 +82,21 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 | **[Lightpanda](https://lab.gguerreiro232.com/go/lightpanda-browser/)** | Browser feito só para agentes de IA | [▶️](https://youtu.be/jhyANwJYDcs) |
 | **[OpenBot](https://lab.gguerreiro232.com/go/openbot-copilotkit/)** | Cada IA com o seu próprio browser e ficheiros | [▶️](https://youtu.be/f4MTkmo6dsM) |
 | **[Harvey](https://lab.gguerreiro232.com/go/harvey-agente-vendas/)** | Agente de vendas que corre na tua subscrição Claude ou Codex | [▶️](https://youtu.be/ULN32dZ6SQg) |
-| **[claude-seo](https://lab.gguerreiro232.com/go/claude-seo-skill/)** | Skill de SEO técnico e GEO para o Claude Code |  |
+| **[claude-seo](https://lab.gguerreiro232.com/go/claude-seo-skill/)** | Skill de SEO técnico e GEO para o Claude Code | <sub>só link</sub> |
 | **[Andrej Karpathy Skills](https://lab.gguerreiro232.com/go/claude-md-karpathy/)** | Um CLAUDE.md com as regras do Karpathy para agentes de código | [▶️](https://youtu.be/WjAwiVp0P-g) |
 | **[Knowledge Work Plugins](https://lab.gguerreiro232.com/go/claude-cowork-plugins/)** | 11 plugins open source da Anthropic para o Claude Cowork | [▶️](https://youtu.be/bNZPEHVEgzM) |
-| **[Superpowers](https://lab.gguerreiro232.com/go/claude-superpowers/)** | Metodologia completa para o Claude Code antes de escrever código | [▶️](https://youtu.be/rn3H2I45zKA) |
-| **[security-audit-skill (Cloudflare)](https://lab.gguerreiro232.com/go/security-audit-cloudflare/)** | Skill de auditoria de segurança para agentes |  |
-| **[impeccable](https://lab.gguerreiro232.com/go/impeccable-design/)** | Critério de design para agentes de código |  |
-| **[claude-mem](https://lab.gguerreiro232.com/go/claude-mem/)** | Memória persistente para o Claude Code |  |
+| **[Superpowers](https://lab.gguerreiro232.com/go/claude-superpowers/)** | Metodologia completa para o Claude Code antes de escrever código | [▶️](https://youtu.be/rn3H2I45zKA) [▶️](https://youtu.be/KR88xYtzyRo) |
+| **[security-audit-skill (Cloudflare)](https://lab.gguerreiro232.com/go/security-audit-cloudflare/)** | Skill de auditoria de segurança para agentes | <sub>só link</sub> |
+| **[impeccable](https://lab.gguerreiro232.com/go/impeccable-design/)** | Critério de design para agentes de código | <sub>só link</sub> |
+| **[claude-mem](https://lab.gguerreiro232.com/go/claude-mem/)** | Memória persistente para o Claude Code | <sub>só link</sub> |
 | **[Jev 1.14.0](https://lab.gguerreiro232.com/go/jev-1-14/)** | Agentes de IA que simulam cenários antes de escrever código | [▶️](https://youtu.be/mboTzwouzqA) |
 | **[Claude Code Enterprise](https://lab.gguerreiro232.com/go/claude-code-enterprise/)** | Agente de terminal da Anthropic para equipas | [▶️](https://youtu.be/W-9jfv8ViLA) |
-| **[3 dicas de produtividade com IA](https://lab.gguerreiro232.com/go/3-dicas-produtividade-ia/)** | Serviços de IA |  |
-| **[Antes/Depois: sem Claude vs com Claude](https://lab.gguerreiro232.com/go/antes-depois-claude/)** | Agente de código no terminal |  |
-| **[REA: engenharia reversa com IA](https://lab.gguerreiro232.com/go/rea-engenharia-reversa/)** | IA a abrir apps fechadas com Ghidra e Hopper |  |
+| **[3 dicas de produtividade com IA](https://lab.gguerreiro232.com/go/3-dicas-produtividade-ia/)** | Serviços de IA | [▶️](https://youtu.be/IsXTmWYT1r8) |
+| **[Antes/Depois: sem Claude vs com Claude](https://lab.gguerreiro232.com/go/antes-depois-claude/)** | Agente de código no terminal | [▶️](https://youtu.be/brFOWAZkIss) |
+| **[REA: engenharia reversa com IA](https://lab.gguerreiro232.com/go/rea-engenharia-reversa/)** | IA a abrir apps fechadas com Ghidra e Hopper | [▶️](https://youtu.be/r_KyXSumd5A) |
 | **[Hermes Agent](https://lab.gguerreiro232.com/go/hermes/)** | Agente de IA open source que vive no teu computador | [▶️](https://youtu.be/gLz1B_2IkP0) |
-| **[Empresa de 13 Agentes](https://lab.gguerreiro232.com/go/empresa-13-agentes/)** | Serviços de IA |  |
-| **[Ruflo](https://lab.gguerreiro232.com/go/ruflo/)** | Agentes para o Claude Code |  |
+| **[Empresa de 13 Agentes](https://lab.gguerreiro232.com/go/empresa-13-agentes/)** | Serviços de IA | <sub>só link</sub> |
+| **[Ruflo](https://lab.gguerreiro232.com/go/ruflo/)** | Agentes para o Claude Code | [▶️](https://youtu.be/F6jOHzKc-1w) |
 | **[rea](https://lab.gguerreiro232.com/go/rea/)** | Ferramenta open source | [▶️](https://youtu.be/Z1PyuAHT5Z8) |
 | **[OpenCode 2.0](https://lab.gguerreiro232.com/go/opencode-2/)** | Agente de código open source | [▶️](https://youtu.be/sORF_wdXodg) |
 | **[AI-DLC Workflows](https://lab.gguerreiro232.com/go/aidlc-workflows/)** | Fluxos de desenvolvimento com IA da AWS | [▶️](https://youtu.be/XDns5aAJo38) |
@@ -109,16 +109,16 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 
 | | O que é | Vídeo |
 |---|---|:---:|
-| **[Claude Fable 5.2](https://lab.gguerreiro232.com/go/fable-52/)** | Página oficial da Anthropic com disponibilidade e preços |  |
-| **[Kimi K3.1 Pro](https://lab.gguerreiro232.com/go/kimi-k31/)** | Página oficial do Kimi K3.1 Pro: modelo de pesos abertos com janela de 1M de tokens |  |
-| **[deepseek v41](https://lab.gguerreiro232.com/go/deepseek-v41/)** |  |  |
+| **[Claude Fable 5.2](https://lab.gguerreiro232.com/go/fable-52/)** | Página oficial da Anthropic com disponibilidade e preços | <sub>só link</sub> |
+| **[Kimi K3.1 Pro](https://lab.gguerreiro232.com/go/kimi-k31/)** | Página oficial do Kimi K3.1 Pro: modelo de pesos abertos com janela de 1M de tokens | <sub>só link</sub> |
+| **[deepseek v41](https://lab.gguerreiro232.com/go/deepseek-v41/)** |  | <sub>só link</sub> |
 | **[Claude Opus 5.5](https://lab.gguerreiro232.com/go/claude-opus-5-5/)** | Modelo de topo da Anthropic, 40% mais barato | [▶️](https://youtu.be/pqD-h5cVAMA) |
 | **[Ollama: IA local no teu PC](https://lab.gguerreiro232.com/go/ollama-ia-local/)** | Corre modelos de IA na tua placa, sem conta nem nuvem | [▶️](https://youtu.be/Ri0G1sA-lzA) |
 | **[Claude Sonnet 5.5](https://lab.gguerreiro232.com/go/claude-sonnet-5-5/)** | Modelo da Anthropic, mais rápido e mais barato | [▶️](https://youtu.be/dWkfp1kQPQY) |
-| **[Top 5 repos para IA local](https://lab.gguerreiro232.com/go/top-5-repos-ia-local/)** | Ollama, n8n, Pi-hole, Proxmox e mais um |  |
-| **[DeepSeek V3 vs Claude](https://lab.gguerreiro232.com/go/deepseek-v3-vs-claude/)** | Custo-benefício para automações e homelab |  |
-| **[Ollama + Claude Code](https://lab.gguerreiro232.com/go/ollama-claude-code/)** | IA local no Claude Code, sem cloud |  |
-| **[Claude Code Local](https://lab.gguerreiro232.com/go/claude-code-local/)** | Claude Code sem internet (via Ollama) |  |
+| **[Top 5 repos para IA local](https://lab.gguerreiro232.com/go/top-5-repos-ia-local/)** | Ollama, n8n, Pi-hole, Proxmox e mais um | [▶️](https://youtu.be/-ZiRx3K_ZY0) |
+| **[DeepSeek V3 vs Claude](https://lab.gguerreiro232.com/go/deepseek-v3-vs-claude/)** | Custo-benefício para automações e homelab | [▶️](https://youtu.be/UkG_GP2v7Zc) |
+| **[Ollama + Claude Code](https://lab.gguerreiro232.com/go/ollama-claude-code/)** | IA local no Claude Code, sem cloud | [▶️](https://youtu.be/FI8BhPG3Aeo) |
+| **[Claude Code Local](https://lab.gguerreiro232.com/go/claude-code-local/)** | Claude Code sem internet (via Ollama) | <sub>só link</sub> |
 | **[Claude Haiku 5.5](https://lab.gguerreiro232.com/go/claude-haiku-5-5/)** | Modelo rápido e barato da Anthropic | [▶️](https://youtu.be/v6gTkGhc0G4) |
 | **[LFM 2.5](https://lab.gguerreiro232.com/go/lfm-2-5/)** | Modelo local da Liquid AI | [▶️](https://youtu.be/3wYfqsTgD_Y) |
 
@@ -130,14 +130,14 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 | | O que é | Vídeo |
 |---|---|:---:|
 | **[kube32](https://lab.gguerreiro232.com/go/kube32-esp32/)** | Kubernetes a gerir microcontroladores ESP32 | [▶️](https://youtu.be/SU-mBzw5xC4) |
-| **[Tour do meu homelab](https://lab.gguerreiro232.com/go/setup-homelab-tour/)** | Proxmox, Ollama, n8n, Pi-hole e backups numa máquina |  |
-| **[Servidor em casa com modelo local](https://lab.gguerreiro232.com/go/servidor-casa/)** | O guia: seu servidor lê documentos, organiza fotos e controla a casa, sem nuvem |  |
-| **[O meu homelab](https://lab.gguerreiro232.com/go/homelab/)** | O que corre no homelab do KCUuLab: um mini PC, Proxmox e 9 máquinas |  |
-| **[5 apps no servidor em casa](https://lab.gguerreiro232.com/go/5-apps-em-casa/)** | Pi-hole, SearXNG, Home Assistant, AudioBookShelf e Tailscale |  |
-| **[Wi-Fi lento à noite](https://lab.gguerreiro232.com/go/wifi-lento/)** | Guias de rede do KCUuLab |  |
-| **[umbrelOS 2.0](https://lab.gguerreiro232.com/go/umbrel-2-0/)** | Servidor de casa com cara de Apple |  |
-| **[3 coisas do servidor em casa](https://lab.gguerreiro232.com/go/3-coisas-servidor/)** | Guia para não perderes tudo: backups no Proxmox |  |
-| **[Backups no Proxmox (Parte 2)](https://lab.gguerreiro232.com/go/backups-parte-2/)** | Guia oficial de backups do Proxmox |  |
+| **[Tour do meu homelab](https://lab.gguerreiro232.com/go/setup-homelab-tour/)** | Proxmox, Ollama, n8n, Pi-hole e backups numa máquina | <sub>só link</sub> |
+| **[Servidor em casa com modelo local](https://lab.gguerreiro232.com/go/servidor-casa/)** | O guia: seu servidor lê documentos, organiza fotos e controla a casa, sem nuvem | <sub>só link</sub> |
+| **[O meu homelab](https://lab.gguerreiro232.com/go/homelab/)** | O que corre no homelab do KCUuLab: um mini PC, Proxmox e 9 máquinas | [▶️](https://youtu.be/VeKrlZtdfrQ) |
+| **[5 apps no servidor em casa](https://lab.gguerreiro232.com/go/5-apps-em-casa/)** | Pi-hole, SearXNG, Home Assistant, AudioBookShelf e Tailscale | [▶️](https://youtu.be/XtUPeC52YMI) |
+| **[Wi-Fi lento à noite](https://lab.gguerreiro232.com/go/wifi-lento/)** | Guias de rede do KCUuLab | <sub>só link</sub> |
+| **[umbrelOS 2.0](https://lab.gguerreiro232.com/go/umbrel-2-0/)** | Servidor de casa com cara de Apple | [▶️](https://youtu.be/Ik4DIOtMmIo) |
+| **[3 coisas do servidor em casa](https://lab.gguerreiro232.com/go/3-coisas-servidor/)** | Guia para não perderes tudo: backups no Proxmox | [▶️](https://youtu.be/CYHuv6VpZO8) |
+| **[Backups no Proxmox (Parte 2)](https://lab.gguerreiro232.com/go/backups-parte-2/)** | Guia oficial de backups do Proxmox | [▶️](https://youtu.be/3aqIx9ZYd_U) |
 | **[Pulse Local](https://lab.gguerreiro232.com/go/pulse-local/)** | Finanças pessoais locais | [▶️](https://youtu.be/Y-Q0vBJ3QaU) |
 | **[Flipflop](https://lab.gguerreiro232.com/go/flipflop/)** | Túneis para expor serviços locais | [▶️](https://youtu.be/RyANu1RTrB0) |
 
@@ -151,10 +151,10 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 | **[Overtone](https://lab.gguerreiro232.com/go/overtone-legendas/)** | Legendas que se ajustam a qualquer formato de ecrã | [▶️](https://youtu.be/7X-cmyDUj8k) |
 | **[Photocraft](https://lab.gguerreiro232.com/go/photocraft-rust/)** | Editor de imagens open source em Rust puro | [▶️](https://youtu.be/0dkhCiN8LKM) |
 | **[CADCraft](https://lab.gguerreiro232.com/go/cadcraft-rust/)** | CAD e design 3D open source, em Rust puro | [▶️](https://youtu.be/4U_MTbQt59Y) |
-| **[Blender, o programa do Óscar](https://lab.gguerreiro232.com/go/blender/)** | O programa open source onde fizeram o Flow, Óscar de animação 2025: onde o descarregar e por onde começar |  |
-| **[Chatterbox](https://lab.gguerreiro232.com/go/chatterbox/)** | IA que clona a voz |  |
-| **[Craft (alternativas grátis à Adobe)](https://lab.gguerreiro232.com/go/craft-adobe-gratis/)** | Photocraft, Filmcraft e Artcraft: alternativa open source à Adobe, em Rust |  |
-| **[HyperFrames](https://lab.gguerreiro232.com/go/hyperframes/)** | Vídeos feitos com código (HTML) |  |
+| **[Blender, o programa do Óscar](https://lab.gguerreiro232.com/go/blender/)** | O programa open source onde fizeram o Flow, Óscar de animação 2025: onde o descarregar e por onde começar | <sub>só link</sub> |
+| **[Chatterbox](https://lab.gguerreiro232.com/go/chatterbox/)** | IA que clona a voz | [▶️](https://youtu.be/oTSvWdry7Jo) |
+| **[Craft (alternativas grátis à Adobe)](https://lab.gguerreiro232.com/go/craft-adobe-gratis/)** | Photocraft, Filmcraft e Artcraft: alternativa open source à Adobe, em Rust | [▶️](https://youtu.be/N4k1KUG-Pd0) |
+| **[HyperFrames](https://lab.gguerreiro232.com/go/hyperframes/)** | Vídeos feitos com código (HTML) | [▶️](https://youtu.be/l9oxCEn9VGU) |
 | **[PDF to MP3](https://lab.gguerreiro232.com/go/pdf-to-mp3/)** | Converter PDF em áudio | [▶️](https://youtu.be/O-0dVbCXmaA) |
 | **[Guitoro](https://lab.gguerreiro232.com/go/guitoro/)** | Aprender guitarra com IA | [▶️](https://youtu.be/nYR48t0IrH4) |
 
@@ -165,17 +165,17 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 
 | | O que é | Vídeo |
 |---|---|:---:|
-| **[Sherlock (OSINT)](https://lab.gguerreiro232.com/go/osint-sherlock/)** | Sherlock: ferramenta gratuita e aberta que procura um username em várias redes sociais |  |
+| **[Sherlock (OSINT)](https://lab.gguerreiro232.com/go/osint-sherlock/)** | Sherlock: ferramenta gratuita e aberta que procura um username em várias redes sociais | <sub>só link</sub> |
 | **[tmate](https://lab.gguerreiro232.com/go/tmate-pair-debug/)** | Um comando que liga duas pessoas ao mesmo terminal por SSH, com modo só de leitura | [▶️](https://youtu.be/CG-ruWHtwvQ) |
-| **[GitDiagram](https://lab.gguerreiro232.com/go/gitdiagram-arquitetura/)** | Troca "hub" por "diagram" no link do GitHub e vês a arquitetura do projeto |  |
+| **[GitDiagram](https://lab.gguerreiro232.com/go/gitdiagram-arquitetura/)** | Troca "hub" por "diagram" no link do GitHub e vês a arquitetura do projeto | <sub>só link</sub> |
 | **[Live Share](https://lab.gguerreiro232.com/go/liveshare-pair-programming/)** | Extensão gratuita do VS Code: um cursor por pessoa, terminal e debug partilhados | [▶️](https://youtu.be/LLeQVs4q11Q) |
 | **[dontallow](https://lab.gguerreiro232.com/go/dontallow-mac/)** | O Mac deixa de interromper com o aviso de rede local | [▶️](https://youtu.be/AfOILmXOVZM) |
 | **[Clova](https://lab.gguerreiro232.com/go/clova-email/)** | Um endereço de email por empresa, trancado no primeiro remetente | [▶️](https://youtu.be/EnM642_R1ao) |
 | **[Graphicle](https://lab.gguerreiro232.com/go/graphicle-diagramas/)** | Lê o código e desenha o grafo de arquitetura sozinho | [▶️](https://youtu.be/7eAwNud1oK8) |
 | **[Go 1.27](https://lab.gguerreiro232.com/go/go-1-27-http/)** | Reutilização de ligações HTTP/1 melhorada | [▶️](https://youtu.be/ChhvYqE6DTs) |
 | **[Petal](https://lab.gguerreiro232.com/go/petal-pair-programming/)** | Pair programming open source, um cursor por pessoa | [▶️](https://youtu.be/LDILC0xqk8E) |
-| **[5 atalhos de teclado](https://lab.gguerreiro232.com/go/atalhos-teclado/)** | Truques e guias do KCUuLab |  |
-| **[5 repositórios do GitHub](https://lab.gguerreiro232.com/go/5-repos-github/)** | Tabela de links dos vídeos do KCUuLAB |  |
+| **[5 atalhos de teclado](https://lab.gguerreiro232.com/go/atalhos-teclado/)** | Truques e guias do KCUuLab | <sub>só link</sub> |
+| **[5 repositórios do GitHub](https://lab.gguerreiro232.com/go/5-repos-github/)** | Tabela de links dos vídeos do KCUuLAB | <sub>só link</sub> |
 
 </details>
 
@@ -191,7 +191,7 @@ Carrega num tema para o abrir. Dentro de cada um, os mais recentes estão em cim
 | **[Xbox 360 hack](https://lab.gguerreiro232.com/go/xbox-360-glitch/)** | Fault injection numa Xbox 360 com um Raspberry Pi Pico | [▶️](https://youtu.be/FPiSSUijk88) |
 | **[Indigene](https://lab.gguerreiro232.com/go/indigene-plantas/)** | Plantas nativas da tua zona, a partir da localização | [▶️](https://youtu.be/1ot-nOFcD5k) |
 | **[Duck Pond](https://lab.gguerreiro232.com/go/duck-pond/)** | Lagoa de patos com som sintetizado ao vivo | [▶️](https://youtu.be/R7o--RjqBL4) |
-| **[5 jogos com segredos](https://lab.gguerreiro232.com/go/jogos-segredos/)** | Histórias e vídeos do KCUuLab |  |
+| **[5 jogos com segredos](https://lab.gguerreiro232.com/go/jogos-segredos/)** | Histórias e vídeos do KCUuLab | <sub>só link</sub> |
 | **[openGym](https://lab.gguerreiro232.com/go/opengym/)** | Ginásio open source | [▶️](https://youtu.be/Z26l3rcKqPg) |
 | **[Museu da Vinci 3D](https://lab.gguerreiro232.com/go/museu-vinci/)** | Museu virtual em 3D | [▶️](https://youtu.be/_PyWAxv5pTY) |
 | **[AnyPS5](https://lab.gguerreiro232.com/go/anyps5/)** | Ferramenta open source para PS5 | [▶️](https://youtu.be/YaK3ynHiNMc) |
@@ -209,7 +209,7 @@ Os produtos que aparecem nos vídeos são da [KCU Services](https://services.ggu
   <tr>
     <td width="33%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><img src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/pihole-anti-apostas.png" width="100%" alt="Pi-hole anti-apostas na loja"></a><br/>
-      <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><b>Pi-hole anti-apostas</b></a><br/>Fecha a porta às apostas e à pornografia na casa toda.<br/>
+      <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><b>Pi-hole anti-apostas</b></a><br/>Bloqueia sites conhecidos de apostas e de pornografia na rede de casa.<br/>
       <sub>Vídeos: <a href="https://youtu.be/wIvhhT9KwL0">▶️</a> <a href="https://youtu.be/3XPW3L0_kkk">▶️</a> <a href="https://youtu.be/OJaOaFvmLL4">▶️</a> <a href="https://youtu.be/2H8oiDTNr4o">▶️</a></sub>
     </td>
     <td width="33%" valign="top">
