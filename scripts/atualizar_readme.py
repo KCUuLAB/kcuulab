@@ -3,6 +3,7 @@
 Fonte: https://lab.gguerreiro232.com/go/links.json (gerada pelo funil do site).
 Corre sozinho na GitHub Action `atualizar-readme.yml` (todos os dias e a pedido).
 Só mexe no que está entre os marcadores <!-- LINKS:INICIO --> e <!-- LINKS:FIM -->.
+Não publica links do YouTube, mesmo que a fonte os traga: os vídeos são não listados.
 Os produtos ficam de fora da lista: têm uma secção própria no README, um cartão cada.
 Sem dependências: só a biblioteca padrão do Python. `--teste` corre as verificações.
 """
@@ -15,8 +16,6 @@ from pathlib import Path
 
 FONTE = "https://lab.gguerreiro232.com/go/links.json"
 README = Path(__file__).resolve().parent.parent / "README.md"
-# Vídeos que faltam na fonte: {"slug": "id do YouTube"}. Só entram os que têm o link /go/<slug> na própria descrição.
-VIDEOS = json.loads((Path(__file__).resolve().parent / "videos.json").read_text(encoding="utf-8"))
 INICIO, FIM = "<!-- LINKS:INICIO -->", "<!-- LINKS:FIM -->"
 
 # O primeiro tema com uma palavra no endereço, no nome ou na descrição fica com o link.
@@ -53,17 +52,14 @@ def tema(link):
 
 
 def juntar(links):
-    """Um só registo por nome: fica o mais recente, com os vídeos de todos."""
+    """Um só registo por nome: fica o mais recente."""
     vistos = {}
     for l in links:
         if l.get("categoria") == "produto":
             continue
         nome = l["nome"].replace("-", " ") if l["nome"] == l["slug"] and not l.get("descricao") else l["nome"]
-        r = vistos.setdefault(nome.lower(), {**l, "nome": nome, "videos": []})
+        r = vistos.setdefault(nome.lower(), {**l, "nome": nome})
         r["descricao"] = r.get("descricao") or l.get("descricao", "")
-        video = l.get("youtube") or (f"https://youtu.be/{VIDEOS[l['slug']]}" if l["slug"] in VIDEOS else "")
-        if video and video not in r["videos"]:
-            r["videos"].append(video)
     return list(vistos.values())
 
 
@@ -75,11 +71,10 @@ def blocos(links):
     for nome, itens in grupos.items():
         if not itens:
             continue
-        linhas = [f"<details>\n<summary><b>{nome}</b> · {len(itens)}</summary>\n", "| | O que é | Vídeo |", "|---|---|:---:|"]
+        linhas = [f"<details>\n<summary><b>{nome}</b> · {len(itens)}</summary>\n", "| | O que é |", "|---|---|"]
         for l in itens:
             desc = re.sub(rf"^{re.escape(l['nome'])}: (\w)", lambda m: m[1].upper(), l["descricao"]).rstrip(".")
-            videos = " ".join(f"[▶️]({v})" for v in l["videos"]) or "<sub>só link</sub>"
-            linhas.append(f"| **[{celula(l['nome'])}]({l['url']})** | {celula(desc)} | {videos} |")
+            linhas.append(f"| **[{celula(l['nome'])}]({l['url']})** | {celula(desc)} |")
         saida.append("\n".join(linhas) + "\n\n</details>")
     return "\n\n".join(saida)
 
@@ -107,9 +102,8 @@ def teste():
     p = {**a, "nome": "Produto", "categoria": "produto"}
     cru = {"slug": "jogo-novo", "nome": "jogo-novo", "categoria": "github", "url": u}
     t = blocos([a, b, p, cru])
-    assert t.count("Claude \\| Code") == 1 and "[▶️](v1) [▶️](v2)" in t and "&lt;novo&gt;" in t
-    assert "Produto" not in t and "jogo novo" in t and tema(cru) == TEMAS[0][0] and t.count("<details>") == 2 and "só link" in t
-    assert juntar([{**cru, "slug": "homelab"}])[0]["videos"] == ["https://youtu.be/" + VIDEOS["homelab"]]
+    assert t.count("Claude \\| Code") == 1 and "&lt;novo&gt;" in t and "v1" not in t and "youtu" not in t
+    assert "Produto" not in t and "jogo novo" in t and tema(cru) == TEMAS[0][0] and t.count("<details>") == 2
     print("ok")
 
 
