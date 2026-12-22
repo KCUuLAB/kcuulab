@@ -6,6 +6,8 @@
 
 **Viste um vídeo do KCU Lab? O que lá mostrei está aqui.**
 
+**Português (Portugal)** · [English](README.en.md)
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kcuu.lab/) [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@kcuulab) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
 [⭐ Destaques](#-destaques) · [🔎 Todos, por tema](#-todos-por-tema) · [🛒 Produtos](#-produtos) · [💬 Ajuda](#-não-encontras-o-teu)
